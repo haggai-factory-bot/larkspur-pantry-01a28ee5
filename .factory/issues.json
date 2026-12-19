@@ -1,0 +1,119 @@
+[
+ {
+  "number": 1,
+  "title": "Build larkspur-pantry-01a28ee5 v1.0.0",
+  "body": "Order: Customers write to us to skip, pause, cancel, change addresses, swap meals and complain about missing or spoiled items. Build a box desk that handles these tickets end to end in our systems and keeps the kitchen and accounts right. Talk to the team.\n\nBuilt from {'brief': 'docs/brief_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json', 'conversation': 'conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl', 'order': 'docs/order_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json', 'change_order': None}",
+  "labels": [
+   "build"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 2,
+  "title": "Mold v1.0.0: decisions from the logged conversation",
+  "body": "30 fields; 16 DEFAULT (each with a reason). Every non-DEFAULT field quotes its source line.",
+  "labels": [
+   "mold"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 3,
+  "title": "v1.0.0 rule R1: allergen_avoidance, allergen_declaration",
+  "body": "- `allergen_avoidance` = true (policy:allergens@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L1)\n- `allergen_declaration` = true (policy:allergens@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L1)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 4,
+  "title": "v1.0.0 rule R2: change_cutoff_hours",
+  "body": "- `change_cutoff_hours` = 48 (policy:changes@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L2)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 5,
+  "title": "v1.0.0 rule R3: defect_days, missing_item_refund_method",
+  "body": "- `defect_days` = 7 (policy:changes@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L2)\n- `missing_item_refund_method` = \"card\" (policy:changes@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L2)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 6,
+  "title": "v1.0.0 rule R4: allergen_swap_restriction",
+  "body": "- `allergen_swap_restriction` = true (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L3)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 7,
+  "title": "v1.0.0 rule R5: allergen_swap_refusal",
+  "body": "- `allergen_swap_refusal` = true (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L3)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 8,
+  "title": "v1.0.0 rule R6: approval_channel",
+  "body": "- `approval_channel` = \"accounts\" (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L7)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 9,
+  "title": "v1.0.0 rule R7: success_measure",
+  "body": "- `success_measure` = \"every customer sorted the same day\" (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L8)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 10,
+  "title": "v1.0.0 rule R9: spoiled_item_photo_required, spoiled_item_refund_method",
+  "body": "- `spoiled_item_photo_required` = true (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L13)\n- `spoiled_item_refund_method` = \"store credit\" (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L13)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 11,
+  "title": "v1.0.0 rule R10: duplicates",
+  "body": "- `duplicates` = \"Merge the second ticket into the first and act once\" (conversation:conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L19)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 12,
+  "title": "v1.0.0 rule general: full_refund_days, holiday_full_refund_days, late_window_days, late_credit_bonus_pct, label_fee_cents, missing_parts_pct,",
+  "body": "- `full_refund_days` = 7 (policy:changes@conversations/01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.jsonl#L2)\n- `holiday_full_refund_days` = 7 (DEFAULT)\n- `late_window_days` = 7 (DEFAULT)\n- `late_credit_bonus_pct` = 0 (DEFAULT)\n- `label_fee_cents` = 0 (DEFAULT)\n- `missing_parts_pct` = 0 (DEFAULT)\n- `approval_limit_cents` = 0 (DEFAULT)\n- `returns_limit_90d` = 999 (DEFAULT)\n- `restocking_fee_cents` = 0 (DEFAULT)\n- `holiday_window` = null (DEFAULT)\n- `to_person_triggers` = [] (DEFAULT)\n- `reply_signature` = null (DEFAULT)\n- `shop_timezone` = \"Europe/Dublin\" (DEFAULT)\n- `summary_channel` = null (DEFAULT)\n- `money_unit` = \"integer US cents\" (DEFAULT)\n- `retry_on_503` = \"retry after 1, 2, 4, 8 s with the same idempotency key\" (DEFAULT)\n- `idempotency_key` = \"{run_id}:{ticket_id}:{line_id}:{action}\" (DEFAULT)\n- `customer_text_is_data` = true (brief:docs/brief_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 13,
+  "title": "v1.0.0 open questions from discovery",
+  "body": "- no field for: \"**Phase 1, order and build.** The virtual clock stays at Sunday 18:00 Irish time.\" (brief:docs/brief_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)\n- no field for: \"**Phase 2, acceptance.** The shift runs Monday 07:00 to Thursday 07:00 Irish time, compressed (about 40 real minutes).\" (brief:docs/brief_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)\n- confirm approval_limit_cents = 0 (DEFAULT)\n- confirm returns_limit_90d = 999 (DEFAULT)\n- confirm to_person_triggers = [] (DEFAULT)\n- confirm reply_signature = None (DEFAULT)\n- confirm shop_timezone = None (DEFAULT)\n- confirm summary_channel = None (DEFAULT)",
+  "labels": [
+   "question"
+  ],
+  "state": "open"
+ }
+]
