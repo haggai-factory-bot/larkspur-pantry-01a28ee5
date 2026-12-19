@@ -1,0 +1,13 @@
+{
+ "version": "1.0.0",
+ "policy_id": "v1",
+ "full_refund_days": 7,
+ "holiday_full_refund_days": 7,
+ "late_window_days": 7,
+ "late_credit_bonus_pct": 0,
+ "label_fee_cents": 0,
+ "missing_parts_pct": 0,
+ "defect_days": 7,
+ "approval_limit_cents": 0,
+ "returns_limit_90d": 999
+}
