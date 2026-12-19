@@ -115,5 +115,41 @@
    "question"
   ],
   "state": "open"
+ },
+ {
+  "number": 14,
+  "title": "Change order larkspur-change-1: v1.1.0",
+  "body": "Two changes from now: refunds for missing items over €20 need Aoife's approval in #accounts (no approval was needed below €300 before), and spoiled items with a photo are refunded to the card instead of credited. Thursday's packing cutoff moves to Tuesday 12:00.\n\nEffective from 2026-03-10T13:00:00Z",
+  "labels": [
+   "change"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 15,
+  "title": "Mold v1.1.0: decisions from the logged conversation",
+  "body": "3 fields; 0 DEFAULT (each with a reason). Every non-DEFAULT field quotes its source line.",
+  "labels": [
+   "mold"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 16,
+  "title": "v1.1.0 rule general: to_person_triggers, spoiled_item_resolution, packing_cutoff_thursday",
+  "body": "- `to_person_triggers` = [\"missing items over €20\"] (change_order:docs/change_order_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)\n- `spoiled_item_resolution` = \"card\" (change_order:docs/change_order_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)\n- `packing_cutoff_thursday` = \"Tuesday 12:00\" (change_order:docs/change_order_01a28ee5-e2b8-76a4-8d4f-a0d9feab6b1a.json)",
+  "labels": [
+   "rule"
+  ],
+  "state": "open"
+ },
+ {
+  "number": 17,
+  "title": "v1.1.0 open questions from discovery",
+  "body": "- confirm full_refund_days = 30 (DEFAULT)\n- confirm approval_limit_cents = 0 (DEFAULT)\n- confirm to_person_triggers = [] (DEFAULT)\n- confirm reply_signature = None (DEFAULT)\n- confirm shop_timezone = None (DEFAULT)\n- confirm summary_channel = None (DEFAULT)\n- does the rest of the policy stay the same? (DEFAULT)",
+  "labels": [
+   "question"
+  ],
+  "state": "open"
  }
 ]
